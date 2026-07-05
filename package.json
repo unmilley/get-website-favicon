@@ -1,10 +1,10 @@
 {
   "name": "@unmilley/get-website-favicon",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Extracts a favicon URL for any website in a tiny, dependency-light package.",
+  "homepage": "https://github.com/unmilley/get-website-favicon#readme",
   "license": "MIT",
   "author": "Alexandr Lyadov <hello@milley.uno> (https://milley.uno/)",
-  "homepage": "https://github.com/unmilley/get-website-favicon#readme",
   "repository": {
     "type": "git",
     "url": "https://github.com/unmilley/get-website-favicon.git"
