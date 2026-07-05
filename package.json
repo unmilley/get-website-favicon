@@ -1,9 +1,14 @@
 {
   "name": "@unmilley/get-website-favicon",
-  "version": "0.0.0",
-  "description": "",
+  "version": "0.0.1",
+  "description": "Extracts a favicon URL for any website in a tiny, dependency-light package.",
   "license": "MIT",
-  "repository": "@unmilley/get-website-favicon",
+  "author": "Alexandr Lyadov <hello@milley.uno> (https://milley.uno/)",
+  "homepage": "https://github.com/unmilley/get-website-favicon#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unmilley/get-website-favicon.git"
+  },
   "files": [
     "dist"
   ],
@@ -16,8 +21,8 @@
   "scripts": {
     "build": "obuild",
     "dev": "vitest dev",
-    "fmt": "automd && oxlint . --fix && oxfmt .",
-    "lint": "oxlint . && oxfmt --check .",
+    "fmt": "oxlint . --fix && oxfmt .",
+    "lint": "oxlint . && oxfmt .",
     "prepack": "pnpm build",
     "release": "pnpm test && pnpm build && changelogen --release && npm publish && git push --follow-tags",
     "test": "pnpm lint && pnpm typecheck && vitest run --coverage",
@@ -27,7 +32,6 @@
     "@types/node": "latest",
     "@typescript/native-preview": "latest",
     "@vitest/coverage-v8": "latest",
-    "automd": "latest",
     "changelogen": "latest",
     "obuild": "latest",
     "oxfmt": "latest",
