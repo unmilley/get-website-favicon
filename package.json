@@ -1,6 +1,6 @@
 {
   "name": "@unmilley/get-website-favicon",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Extracts a favicon URL for any website in a tiny, dependency-light package.",
   "license": "MIT",
   "author": "Alexandr Lyadov <hello@milley.uno> (https://milley.uno/)",
